@@ -1,4 +1,0 @@
-``` bash
-rails console 
-```
-
