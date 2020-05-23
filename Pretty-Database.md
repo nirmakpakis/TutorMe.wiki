@@ -1,0 +1,2 @@
+''' bash
+rails console '''
