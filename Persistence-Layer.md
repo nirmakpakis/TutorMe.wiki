@@ -2,7 +2,7 @@ Creating table and model:
 ```bash
 rails generate model User
 ```
-** Adding columns ** to a table can be done from migrate file (It is created using the command above).
+Adding columns to a table can be done from migrate file (It is created using the command above).
 
 ```ruby
 class CreateUsers < ActiveRecord::Migration[6.0]
