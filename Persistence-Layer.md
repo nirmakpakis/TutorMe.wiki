@@ -33,4 +33,4 @@ Now we can create a user.
 ```bash
 User.create!(first_name: "a", last_name: "a", email: "a@dev.com", password: "a")
 ```
-![](https://ibb.co/D5rtk8r)
+![](https://i.postimg.cc/rsY2nSzC/Screen-Shot-2020-05-23-at-7-57-05-PM.png)
