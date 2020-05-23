@@ -1,2 +1,3 @@
-``` bash
-rails console ```
+`` bash
+rails console ``
+
