@@ -1,10 +1,10 @@
 Creating table and model:
-'''bash
+```bash
 rails generate model User
-'''
+```
 ** Adding columns ** to a table can be done from migrate file (It is created using the command above).
 
-'''ruby
+```ruby
 class CreateUsers < ActiveRecord::Migration[6.0]
   def change
     create_table :users do |t|
@@ -16,7 +16,7 @@ class CreateUsers < ActiveRecord::Migration[6.0]
     end
   end
 end
-'''
+```
 
 
 
