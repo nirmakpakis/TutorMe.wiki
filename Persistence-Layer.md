@@ -17,13 +17,20 @@ class CreateUsers < ActiveRecord::Migration[6.0]
   end
 end
 ```
-
-
-
-
-We can manipulate database using migrate files. 
+Accessing database:
 
 ``` bash
 rails console 
 ```
+To make the console pretty we type pry.
 
+```bash
+pry 
+```
+
+Now we can create a user.
+
+```bash
+User.create!(first_name: "a", last_name: "a", email: "a@dev.com", password: "a")
+```
+![](https://ibb.co/D5rtk8r)
