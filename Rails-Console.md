@@ -27,10 +27,7 @@ Type in:
 ```bash
 ActiveRecord::Migration.drop_table(:table_name)
 ```
-Exit Console:
-```bash
-exit()
-```
+
 
 
 
