@@ -26,5 +26,6 @@ In order to integrate the table create into the database, run the following on t
 ```bash
 rails db:migrate
 ```
-
+The console will display:
+![](https://i.postimg.cc/hjm1x1xQ/Screen-Shot-2020-05-24-at-2-38-09-PM.png)
 
