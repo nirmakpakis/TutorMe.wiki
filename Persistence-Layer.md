@@ -17,6 +17,12 @@ class CreateUsers < ActiveRecord::Migration[6.0]
   end
 end
 ```
+Migrating the table
+
+```bash
+bundle exec rake db:migrate
+```
+
 Accessing database:
 
 ``` bash
