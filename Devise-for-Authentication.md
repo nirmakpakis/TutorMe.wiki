@@ -22,4 +22,9 @@ This will create 2 classes:
 * The Model
 ![App/Model/user.rb](https://i.postimg.cc/Pq2Hm1Wy/Screen-Shot-2020-05-24-at-2-15-29-PM.png)
 
+In order to integrate the table create into the database, run the following on terminal:
+```bash
+rails db:migrate
+```
+
 
