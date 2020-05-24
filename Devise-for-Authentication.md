@@ -20,6 +20,6 @@ This will create 2 classes:
 
 
 
-
+![App/Model/user.rb](https://i.postimg.cc/Pq2Hm1Wy/Screen-Shot-2020-05-24-at-2-15-29-PM.png)
 
 
