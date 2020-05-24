@@ -16,10 +16,10 @@ rails g devise:install
 
 This will create 2 classes:
 
+* The Table:
 ![](https://i.postimg.cc/13F4c7XH/Screen-Shot-2020-05-24-at-2-10-48-PM.png)
 
-
-
+* The Model
 ![App/Model/user.rb](https://i.postimg.cc/Pq2Hm1Wy/Screen-Shot-2020-05-24-at-2-15-29-PM.png)
 
 
